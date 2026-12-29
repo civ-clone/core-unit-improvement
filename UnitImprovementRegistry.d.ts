@@ -12,6 +12,7 @@ export declare class UnitImprovementRegistry
   extends EntityRegistry<UnitImprovement>
   implements IUnitImprovementRegistry
 {
+  private _byUnit;
   constructor();
   getByUnit(unit: Unit): UnitImprovement[];
 }

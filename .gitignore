@@ -206,3 +206,7 @@ GitHub.sublime-settings
 
 # Local History for Visual Studio Code
 .history
+
+# Local pnpm settings
+pnpm-workspace.yaml
+pnpm-lock.yaml
